@@ -1,3 +1,4 @@
+# Atualiza diariamente; roda tambem quando este arquivo muda
 name: Cobrinha de contribuições
 
 on:
