@@ -1,6 +1,6 @@
-<!-- Banner -->
+<!-- Banner animado -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=VR%20CodeWorks&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20Full%20Stack&descAlignY=58&descSize=20" width="100%" alt="Banner" />
+  <img src="./assets/banner.svg" width="100%" alt="VR CodeWorks — código com IA" />
 </p>
 
 <!-- Texto digitando -->
@@ -29,7 +29,26 @@
 ## 📊 Estatísticas
 
 <p align="center">
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="Contribuições" />
+</p>
+
+<p align="center">
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="Estatísticas do GitHub" />
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="Linguagens mais usadas" />
+</p>
+
+<p align="center">
   <img src="https://streak-stats.demolab.com?user=VRCodeWorks&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
+</p>
+
+## 🐍 Cobrinha de contribuições
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VRCodeWorks/VRCodeWorks/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VRCodeWorks/VRCodeWorks/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/VRCodeWorks/VRCodeWorks/output/github-snake-dark.svg" alt="Cobrinha comendo o gráfico de contribuições" />
+  </picture>
 </p>
 
 ---
