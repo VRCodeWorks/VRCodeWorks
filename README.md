@@ -5,13 +5,13 @@
 
 <!-- Texto digitando -->
 <p align="center">
-  <a href="https://github.com/VRodrigues-stark">
+  <a href="https://github.com/VRCodeWorks">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+aqui+%C3%A9+a+VR+CodeWorks+%F0%9F%91%8B;Next.js+%E2%80%A2+React+%E2%80%A2+TypeScript;Supabase+%E2%80%A2+PostgreSQL+%E2%80%A2+Python;Sempre+construindo+algo+novo+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=VRodrigues-stark&label=Visitas%20no%20perfil&color=38bdf8&style=flat" alt="Visitas no perfil" />
+  <img src="https://komarev.com/ghpvc/?username=VRCodeWorks&label=Visitas%20no%20perfil&color=38bdf8&style=flat" alt="Visitas no perfil" />
 </p>
 
 ---
@@ -29,7 +29,7 @@
 ## 📊 Estatísticas
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=VRodrigues-stark&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
+  <img src="https://streak-stats.demolab.com?user=VRCodeWorks&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
 </p>
 
 ---
@@ -37,7 +37,7 @@
 ## 📫 Contato
 
 <p align="center">
-  <a href="https://github.com/VRodrigues-stark">
+  <a href="https://github.com/VRCodeWorks">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <!-- CONTATOS -->
